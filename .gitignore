@@ -1,0 +1,12 @@
+# build output
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.manifest
+# user data
+QuickShot.ini
+GIF/
+*.local.md
